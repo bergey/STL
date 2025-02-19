@@ -27,15 +27,17 @@ Source-repository head
 
 library
   exposed-modules:  Graphics.Formats.STL,
-                    Graphics.Formats.STL.Types,
+                    Graphics.Formats.STL.ASCII,
+                    Graphics.Formats.STL.Binary,
                     Graphics.Formats.STL.Parser,
-                    Graphics.Formats.STL.Printer
+                    Graphics.Formats.STL.Printer,
+                    Graphics.Formats.STL.Types
   -- other-modules:
   -- other-extensions:
-  build-depends:    base >=4.8 && <4.13,
-                    attoparsec >= 0.10 && < 0.14,
-                    text >= 0.11.1.5 && < 1.3,
-                    cereal >= 0.4 && < 0.6,
-                    bytestring >= 0.10.2 && < 0.11
+  build-depends:    base >=4.8 && <4.23,
+                    attoparsec >= 0.10 && < 0.15,
+                    text >= 0.11.1.5 && < 2.2,
+                    binary >= 0.8 && < 0.9,
+                    bytestring >= 0.11 && < 0.13
   hs-source-dirs:   src
   default-language: Haskell2010
